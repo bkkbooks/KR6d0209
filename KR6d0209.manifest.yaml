@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6d0209/v1
 canonical_location: https://kanripo.org/bkk/KR6d0209/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 三觀義
   identifiers:
@@ -21,13 +21,13 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6d0209_000.yaml, hash: 'sha256:2a7d508171a81d1d96e368519a0cf62cb61ff1e3686b5e7981fb165ce7c27e02'}
-  - {seq: 1, filename: KR6d0209_001.yaml, hash: 'sha256:92932163cdbb32989b0a652112e1320690aa2906bef1d2c0ba321377b6353dea'}
-  - {seq: 2, filename: KR6d0209_002.yaml, hash: 'sha256:f178f5a7449d1c3bff216e197ec2277bcd787f26ec56ad14be813af7b5a36e86'}
+  - {seq: 0, filename: KR6d0209_000.yaml, hash: 'sha256:dcef13cbfc917428e152cfdebb410bff93a45ef072fd0ecf84ebfda6e54cd82b'}
+  - {seq: 1, filename: KR6d0209_001.yaml, hash: 'sha256:0225d6fd0d62c80a8f26b0472934ed2fde13f71b66f974a8c2e7f10ad3dc0e48'}
+  - {seq: 2, filename: KR6d0209_002.yaml, hash: 'sha256:379fc4ad0677302120801e79a542d2f6e049e441b077deadb98fb7434af86541'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0209_000.markers.yaml, hash: 'sha256:bb1d6d8e7b1a2ed2cdbb4d8b463f6e1056ed5bef0faa201d7cffb2f16c2f317d'}
-  - {seq: 1, role: markers, filename: assets/KR6d0209_001.markers.yaml, hash: 'sha256:d3cd5674b4233807e5643b107276e4f1e672180e51a4614ba33953ee4ee12947'}
-  - {seq: 2, role: markers, filename: assets/KR6d0209_002.markers.yaml, hash: 'sha256:a50845e639a1762e2e72f4d35434aaa47b0d2f02e062336fe1b153815d564557'}
+  - {seq: 0, role: markers, filename: assets/KR6d0209_000.markers.yaml, hash: 'sha256:c13e4b608b7b9ed8bec6aefb944ab66693b382ce877dc357e9e208001806ef09'}
+  - {seq: 1, role: markers, filename: assets/KR6d0209_001.markers.yaml, hash: 'sha256:58b9571396e4854d01f80462e7f816d0bbf69d9a681d1b8384da9a47b2d437f2'}
+  - {seq: 2, role: markers, filename: assets/KR6d0209_002.markers.yaml, hash: 'sha256:a7699d81448e36335da1225d74c49079ccc633d83be1a404aad467cdbd7fa4e9'}
 table_of_contents:
 - ref:
     seq: 0
@@ -69,4 +69,7 @@ table_of_contents:
   label: 維摩詰經三觀玄義卷下
   type: juan
   level: 1
-hash: sha256:c2c3f1f79e6708f6980a7e0db50acff60b1c26131118e284a3c250687169360d
+hash: sha256:87f5ebc227784e9a6155fa0f39c5f22ef449442408928334a47b4921b3c88daa
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
