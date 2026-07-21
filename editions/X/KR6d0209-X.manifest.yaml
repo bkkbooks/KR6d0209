@@ -19,11 +19,11 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6d0209_000-X.yaml, hash: 'sha256:2a7d508171a81d1d96e368519a0cf62cb61ff1e3686b5e7981fb165ce7c27e02'}
+  - {seq: 0, filename: KR6d0209_000-X.yaml, hash: 'sha256:d75958b7aba55fa840d644e4210139ee2ffeb2d7db85c14fca2a2f5c669b26a2'}
   - {seq: 1, filename: KR6d0209_001-X.yaml, hash: 'sha256:92932163cdbb32989b0a652112e1320690aa2906bef1d2c0ba321377b6353dea'}
   - {seq: 2, filename: KR6d0209_002-X.yaml, hash: 'sha256:f178f5a7449d1c3bff216e197ec2277bcd787f26ec56ad14be813af7b5a36e86'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0209_000-X.markers.yaml, hash: 'sha256:dda8105d1682075f8586e85dded34c403385c15ff95e69bb095adc9a02053ff9'}
+  - {seq: 0, role: markers, filename: assets/KR6d0209_000-X.markers.yaml, hash: 'sha256:fac05259cc552dfc4830565fa74dd773fecd07e3fb1899a3646f464f200fa257'}
   - {seq: 1, role: markers, filename: assets/KR6d0209_001-X.markers.yaml, hash: 'sha256:f2c1119f0063e7eec9a688382a5adfecf22c8d09e42329b9c9ba92a7e00c8c06'}
   - {seq: 2, role: markers, filename: assets/KR6d0209_002-X.markers.yaml, hash: 'sha256:58bfb18d09df0fa7b3c9cb9fd97001a301b9064cca566f308616bbf00351f80f'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6d0209_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 909-A 新刻三觀義序
@@ -67,4 +67,4 @@ table_of_contents:
   label: 維摩詰經三觀玄義卷下
   type: juan
   level: 1
-hash: sha256:3aadb776c1050a672272cf3ae52f097d8794682a23b37f7f07ca835e962cd666
+hash: sha256:ca6046bd9891bbc149768367e12413f2b14e6493cc06248a012ee89016cd4f28
